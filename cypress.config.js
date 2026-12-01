@@ -22,7 +22,7 @@ module.exports = defineConfig({
     specPattern: "cypress/e2e/**/*.feature",
     baseUrl: "https://www.saucedemo.com",
     supportFile: "cypress/support/e2e.js",
-    stepDefinitions: "cypress/e2e/step_definitions/*.js",
+    stepDefinitions: "cypress/support/step_definitions/*.js",
   },
 
   reporter: "mochawesome",
